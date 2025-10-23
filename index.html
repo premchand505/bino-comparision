@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bino: The Interactive Comparison</title>
+    <meta name="description" content="An interactive showcase demonstrating the chaos of traditional search vs. the calm of finding local services with Bino.">
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>The Old Way vs. The Bino Way</h1>
+        <p>A real-time interactive comparison.</p>
+        <button id="start-btn" class="start-btn">▶ Start Comparison</button>
+    </header>
+
+    <main class="comparison-grid">
+        <section class="column" id="chaos-column">
+            <div class="column-header">
+                <h2>The Old Way</h2>
+                <div class="timer" id="chaos-timer">00.00s</div>
+            </div>
+            <div class="chaos-container" id="chaos-container">
+                <div class="window" id="google">
+                    <div class="window-header"><span></span><span></span><span></span></div>
+                    <div class="window-body"><div class="fake-search-bar">best electrician vizag</div><div class="fake-results"><div class="result ad"><b>Ad</b> www.superelectricians.com</div><div class="result">JustDial - Top 10 Electricians</div><div class="result loading"></div></div></div>
+                </div>
+                <div class="window" id="reviews">
+                    <div class="window-header"><span></span><span></span><span></span></div>
+                    <div class="window-body"><h4>Reviews for "OK Electric"</h4><div class="review"><span class="stars">⭐<span class="dim">⭐⭐⭐⭐</span></span><p>"Didn't fix the issue, still charged me."</p></div></div>
+                </div>
+                <div class="window" id="website">
+                    <div class="window-header"><span></span><span></span><span></span></div>
+                    <div class="window-body"><div class="spinner"></div><p>Loading...</p></div>
+                </div>
+                <div class="popup" id="phone-call">
+                    <div class="phone-icon">📞</div><h4>Calling...</h4><p class="busy-signal">BEEP...</p>
+                </div>
+                <button id="stop-chaos-btn" class="stop-chaos-btn is-hidden">I Get It, Stop the Chaos! 🛑</button>
+            </div>
+        </section>
+
+        <section class="column" id="calm-column">
+            <div class="column-header">
+                <h2>The Bino Way</h2>
+                <div class="timer" id="calm-timer">00.00s</div>
+            </div>
+            <div class="bino-phone">
+                <div class="bino-header">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=50x50&data=Bino&color=25D366&bgcolor=FFFFFF&format=svg" alt="Bino Profile Pic">
+                    <div class="header-text"><strong>Bino</strong><span>online</span></div>
+                </div>
+                <div class="bino-chat-area" id="bino-chat-area"></div>
+                <div class="bino-input-bar"><span>Message</span><span class="send-icon">▶</span></div>
+            </div>
+        </section>
+    </main>
+    
+    <section class="results-container is-hidden" id="results-container">
+        <div class="summary-banner" id="summary-banner">
+            <h2>Bino finished in 8.50s. The old way is... still going.</h2>
+        </div>
+        
+        <div class="cta-section">
+            <a href="https://wa.me/1234567890" target="_blank" class="cta-button">Try Bino Now on WhatsApp</a>
+            <p>Or scan the code with your phone:</p>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://wa.me/1234567890" alt="QR Code to start Bino WhatsApp chat" class="qr-code">
+        </div>
+
+        <div id="testimonials" class="testimonials-section">
+            <h2>Trusted by people in Visakhapatnam & beyond</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"I found a plumber during a tiny emergency in literally 30 seconds. My old way would have taken 30 minutes. Bino is a lifesaver."</p>
+                    <cite>– Priya R., Visakhapatnam</cite>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Used to hate finding electricians. Calling 5-6 people... Bino gave me 3 options with prices instantly. Booked one right in the chat."</p>
+                    <cite>– Arjun S., Bengaluru</cite>
+                </div>
+                <div class="testimonial-card">
+                    <p>"This is just... faster. So much faster. Why did we ever use Google for this?"</p>
+                    <cite>– Meera K., Hyderabad</cite>
+                </div>
+            </div>
+        </div>
+        
+        <button id="replay-btn" class="replay-btn">↻ Replay Comparison</button>
+    </section>
+
+    <footer class="main-footer">
+        <p>Made by <a href="https://github.com/premchand505" target="_blank">Prem Chand</a> for Bino</p>
+    </footer>
+
+</body>
+</html>
